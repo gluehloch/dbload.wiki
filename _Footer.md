@@ -1,1 +1,1 @@
-(c) by gluehloch development group
+[andre-winkler.de](http://www.andre-winkler.de)
