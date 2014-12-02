@@ -4,6 +4,6 @@ Welcome to the dbload wiki!
         // Here is my code...
     end;
 
-[Home | DBLOAD](Home-|-DBLOAD)
+Oder auch hier mal anklicken: [Home | DBLOAD](Home-|-DBLOAD)
 
 
