@@ -1,1 +1,1 @@
-[Back to Home](Home) Guckst du: [http://www.andre-winkler.de](http://www.andre-winkler.de)
+[Home](Home) | [http://www.andre-winkler.de](http://www.andre-winkler.de)
